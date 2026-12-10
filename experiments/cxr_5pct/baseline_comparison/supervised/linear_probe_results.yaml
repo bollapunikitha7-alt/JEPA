@@ -1,0 +1,31 @@
+batch_size: 8
+best_epoch: 2
+checkpoint: experiments/cxr_5pct/baseline_comparison/supervised_pretrain/best_model.pth
+dataset: TB_Chest_Radiography_Database
+learning_rate: 0.001
+metrics:
+  accuracy: 0.9523809523809523
+  auroc: 0.8810810810810812
+  ece: !!python/object/apply:numpy._core.multiarray.scalar
+  - !!python/object/apply:numpy.dtype
+    args:
+    - f8
+    - false
+    - true
+    state: !!python/tuple
+    - 3
+    - <
+    - null
+    - null
+    - null
+    - -1
+    - -1
+    - 0
+  - !!binary |
+    GoZhGI17sz8=
+  n_samples: 42
+  nll: 0.19085845351219177
+model: vit_small
+n_train: 168
+n_val: 42
+training_epochs: 5

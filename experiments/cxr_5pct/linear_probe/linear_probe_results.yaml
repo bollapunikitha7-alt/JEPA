@@ -1,0 +1,31 @@
+batch_size: 8
+best_epoch: 4
+checkpoint: experiments/cxr_5pct/checkpoint_latest.pth
+dataset: TB_Chest_Radiography_Database
+learning_rate: 0.001
+metrics:
+  accuracy: 0.9047619047619048
+  auroc: 0.7837837837837838
+  ece: !!python/object/apply:numpy._core.multiarray.scalar
+  - !!python/object/apply:numpy.dtype
+    args:
+    - f8
+    - false
+    - true
+    state: !!python/tuple
+    - 3
+    - <
+    - null
+    - null
+    - null
+    - -1
+    - -1
+    - 0
+  - !!binary |
+    lCRJkg4HvT8=
+  n_samples: 42
+  nll: 0.29664352536201477
+model: vit_small
+n_train: 168
+n_val: 42
+training_epochs: 5

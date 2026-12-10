@@ -1,0 +1,10 @@
+torch>=2.0
+torchvision
+pyyaml
+numpy
+opencv-python
+scikit-image
+scikit-learn
+matplotlib
+pandas
+submitit

@@ -1,0 +1,61 @@
+{
+  "args": {
+    "data_root": "Datasets/CXR_audit_root",
+    "output_dir": "experiments/cxr_5pct",
+    "batch_size": 64,
+    "stages": null,
+    "from_stage": null,
+    "to_stage": null,
+    "force": false,
+    "dry_run": false,
+    "ood_datasets": "Montgomery TB CXR",
+    "seed": 42
+  },
+  "timestamp": "2026-12-02T13:08:19.979828",
+  "git_hash": "de2dccdc112d4187b3b10ca72dfafbb5a0fb02bc",
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "summary": [
+    {
+      "stage": "jepa_pretrain",
+      "status": "skipped",
+      "duration_s": 0.0
+    },
+    {
+      "stage": "mae_pretrain",
+      "status": "skipped",
+      "duration_s": 0.0
+    },
+    {
+      "stage": "supervised_pretrain",
+      "status": "skipped",
+      "duration_s": 0.0
+    },
+    {
+      "stage": "linear_probe",
+      "status": "skipped",
+      "duration_s": 0.0
+    },
+    {
+      "stage": "ood_detection",
+      "status": "skipped",
+      "duration_s": 0.0
+    },
+    {
+      "stage": "baseline_comparison",
+      "status": "skipped",
+      "duration_s": 0.0
+    },
+    {
+      "stage": "robustness_ablation",
+      "status": "skipped",
+      "duration_s": 0.0
+    }
+  ],
+  "torch": "2.10.0+cpu",
+  "torchvision": "0.25.0+cpu",
+  "numpy": "2.4.2",
+  "sklearn": "1.9.1",
+  "PIL": "12.1.0",
+  "yaml": "6.0.3",
+  "matplotlib": "3.10.8"
+}

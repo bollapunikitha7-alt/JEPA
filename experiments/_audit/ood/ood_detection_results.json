@@ -1,0 +1,18 @@
+{
+  "Montgomery": {
+    "energy": {
+      "auroc": 0.7568581780538302,
+      "fpr95": 0.5178571428571429
+    },
+    "mahalanobis": {
+      "auroc": 0.8021911663216011,
+      "fpr95": 0.5595238095238095
+    },
+    "ece": 0.3166593443724065,
+    "n_samples": 138
+  },
+  "id_samples": 168,
+  "unavailable_cohorts": [
+    "Shenzhen"
+  ]
+}

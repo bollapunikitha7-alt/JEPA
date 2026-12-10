@@ -1,0 +1,20 @@
+{
+  "validation_samples": 42,
+  "accuracy": 0.9047619047619048,
+  "auroc": 0.7837837837837838,
+  "optimal_temperature": 1.4347553253173828,
+  "before_calibration": {
+    "ece": 0.1133889300482614,
+    "nll": 0.29664352536201477,
+    "brier_score": 0.15602647426570643
+  },
+  "after_calibration": {
+    "ece": 0.24399067958196002,
+    "nll": 0.3592550754547119,
+    "brier_score": 0.19465803456307262
+  },
+  "improvement": {
+    "ece_percent": -115.18033504515034,
+    "nll_percent": -21.106663297736873
+  }
+}
